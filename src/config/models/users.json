@@ -1,0 +1,110 @@
+{
+  "model": "User",
+  "title": "Gestionar Usuarios",
+  "description": "Gestionar usuarios y roles",
+  "columns": [
+    {
+      "key": "id",
+      "title": "ID",
+      "type": "text",
+      "sortable": true,
+      "hideable": true,
+      "hidden": true,
+      "width": 100
+    },
+    {
+      "key": "name",
+      "title": "Nombre",
+      "type": "text",
+      "sortable": true,
+      "filterable": true,
+      "frozen": true,
+      "width": 200
+    },
+    {
+      "key": "email",
+      "title": "Email",
+      "type": "email",
+      "sortable": true,
+      "filterable": true,
+      "width": 250
+    },
+    {
+      "key": "role",
+      "title": "Rol",
+      "type": "badge",
+      "sortable": true,
+      "filterable": true,
+      "hideable": true,
+      "options": ["admin", "user", "guest"],
+      "width": 120
+    },
+    {
+      "key": "status",
+      "title": "Estado",
+      "type": "badge",
+      "sortable": true,
+      "filterable": true,
+      "hideable": true,
+      "options": ["active", "inactive"],
+      "width": 120
+    },
+    {
+      "key": "createdAt",
+      "title": "Creado",
+      "type": "date",
+      "sortable": true,
+      "hideable": true,
+      "width": 180
+    }
+  ],
+  "rowActions": [
+    {
+      "id": "view",
+      "label": "Ver",
+      "icon": "eye",
+      "variant": "ghost",
+      "action": "view"
+    },
+    {
+      "id": "edit",
+      "label": "Editar",
+      "icon": "pencil",
+      "variant": "ghost",
+      "action": "edit"
+    },
+    {
+      "id": "delete",
+      "label": "Eliminar",
+      "icon": "trash",
+      "variant": "destructive",
+      "action": "delete",
+      "confirmMessage": "¿Estás seguro de eliminar este usuario?"
+    }
+  ],
+  "bulkActions": [
+    {
+      "id": "delete",
+      "label": "Eliminar Seleccionados",
+      "icon": "trash",
+      "variant": "destructive",
+      "action": "delete",
+      "confirmMessage": "¿Estás seguro de eliminar los usuarios seleccionados?"
+    },
+    {
+      "id": "export",
+      "label": "Exportar Seleccionados",
+      "icon": "download",
+      "variant": "outline",
+      "action": "export"
+    }
+  ],
+  "enableSelection": true,
+  "enableMultiSelection": true,
+  "enablePagination": true,
+  "pageSize": 10,
+  "enableSearch": true,
+  "searchPlaceholder": "Buscar usuarios por nombre o email...",
+  "enableFilters": true,
+  "enableExport": true
+}

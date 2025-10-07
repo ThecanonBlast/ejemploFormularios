@@ -1,0 +1,117 @@
+{
+  "model": "Product",
+  "title": "Catalogo de Productos",
+  "description": "Gestionar inventario de productos",
+  "columns": [
+    {
+      "key": "id",
+      "title": "ID",
+      "type": "text",
+      "sortable": true,
+      "hideable": true,
+      "hidden": true
+    },
+    {
+      "key": "sku",
+      "title": "SKU",
+      "type": "text",
+      "sortable": true,
+      "filterable": true,
+      "frozen": true,
+      "width": 120
+    },
+    {
+      "key": "name",
+      "title": "Nombre",
+      "type": "text",
+      "sortable": true,
+      "filterable": true,
+      "width": 250
+    },
+    {
+      "key": "category",
+      "title": "Categoria",
+      "type": "badge",
+      "sortable": true,
+      "filterable": true,
+      "hideable": true,
+      "options": ["Electronics", "Accessories", "Software"],
+      "width": 150
+    },
+    {
+      "key": "price",
+      "title": "Precio",
+      "type": "currency",
+      "sortable": true,
+      "align": "right",
+      "width": 120
+    },
+    {
+      "key": "stock",
+      "title": "Stock",
+      "type": "number",
+      "sortable": true,
+      "align": "center",
+      "width": 100
+    },
+    {
+      "key": "active",
+      "title": "Activo",
+      "type": "boolean",
+      "sortable": true,
+      "filterable": true,
+      "hideable": true,
+      "width": 100
+    },
+    {
+      "key": "createdAt",
+      "title": "Creado",
+      "type": "date",
+      "sortable": true,
+      "hideable": true,
+      "width": 180
+    }
+  ],
+  "rowActions": [
+    {
+      "id": "edit",
+      "label": "Editar",
+      "icon": "pencil",
+      "variant": "ghost",
+      "action": "edit"
+    },
+    {
+      "id": "delete",
+      "label": "Eliminar",
+      "icon": "trash",
+      "variant": "destructive",
+      "action": "delete",
+      "confirmMessage": "¿Estás seguro de eliminar este producto?"
+    }
+  ],
+  "bulkActions": [
+    {
+      "id": "delete",
+      "label": "Eliminar Seleccionados",
+      "icon": "trash",
+      "variant": "destructive",
+      "action": "delete",
+      "confirmMessage": "¿Estás seguro de eliminar los productos seleccionados?"
+    },
+    {
+      "id": "export",
+      "label": "Exportar a CSV",
+      "icon": "download",
+      "variant": "outline",
+      "action": "export"
+    }
+  ],
+  "enableSelection": true,
+  "enableMultiSelection": true,
+  "enablePagination": true,
+  "pageSize": 20,
+  "enableSearch": true,
+  "searchPlaceholder": "Buscar productos por nombre o SKU...",
+  "enableFilters": true,
+  "enableExport": true
+}
